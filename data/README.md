@@ -31,8 +31,8 @@ These header files are reference materials used to map source columns during sta
 
 Obtain the dataset and its documentation directly from Freddie Mac:
 
-- Freddie Mac SFLLD dataset page: [add or verify the official dataset URL]
-- Freddie Mac data download portal: [add or verify the official download URL]
+- [Freddie Mac SFLLD dataset page](https://www.freddiemac.com/research/datasets/sf-loanlevel-dataset)
+- [Freddie Mac data download portal](https://claritydownload.fmapps.freddiemac.com/CRT/)
 
 Access may require registration and sign-in. Consult Freddie Mac's current documentation and applicable terms before downloading or using the data.
 
