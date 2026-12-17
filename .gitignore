@@ -1,0 +1,46 @@
+# Freddie Mac source data and local data extracts
+/data/*.zip
+/data/*.txt
+/data/**/*.zip
+/data/**/*.txt
+/data/**/*.csv
+/data/**/*.tsv
+/data/**/*.parquet
+/data/**/*.feather
+/data/**/*.xlsx
+/data/**/*.xls
+/data/**/*.db
+/data/**/*.sqlite
+/data/**/*.sqlite3
+
+# Database backups and exports
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sql.xz
+*.pgdump
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE state
+.vscode/
+.idea/
