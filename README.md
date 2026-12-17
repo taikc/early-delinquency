@@ -215,8 +215,8 @@ The analysis does not attempt to estimate future default probability, construct 
 
 - [Freddie Mac — Single-Family Loan-Level Dataset](https://www.freddiemac.com/research/datasets/sf-loanlevel-dataset)
 - [Freddie Mac — SFLLD Data Download](https://claritydownload.fmapps.freddiemac.com/CRT/#/sflld)
-- Freddie Mac, *Single-Family Loan-Level Dataset User Guide*, Release 48, October 2026.
-- Freddie Mac, *File Headers*, July 2026.
+- [Freddie Mac, *Single-Family Loan-Level Dataset User Guide*, Release 48, October 2026](https://www.freddiemac.com/fmac-resources/research/pdf/user_guide.pdf)
+- [Freddie Mac, *File Headers*, July 2026](https://www.freddiemac.com/fmac-resources/research/docs/file_headers_july_2026.zip)
 
 ---
 
