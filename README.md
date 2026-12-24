@@ -216,7 +216,11 @@ The analysis does not attempt to estimate future default probability, construct 
 │   └── 05_analysis.sql
 ├── documentation/
 │   ├── Freddie Mac SFLLD Early Delinquency Project Report.pdf
-│   └── Freddie Mac Vintage Sample 2021 - Workbook.pdf
+│   ├── Workbook - data_profiling.csv
+│   ├── Workbook - dictionary_origination.csv
+│   ├── Workbook - dictionary_performance.csv
+│   ├── Workbook - governance.csv
+│   ├── Workbook - workflow.csv
 └── data/
     └── README.md
 ```
