@@ -1,0 +1,48 @@
+layer,source_column,staging_column,description,notes,treatment
+db,/sample_2021.zip/sample_orig_2021.txt,freddiemac.stg_origination,,,
+col,31,44,,,
+1,CLASSIC FICO,classic_fico_raw,Standardized classic FICO credit score.,range 300-850; 9999 = not available,Transformed / Retained for traceability
+2,FIRST PAYMENT DATE,first_payment_date_raw,Date which first scheduled payment on the loan is due.,Format: YYYYMM,Transformed / Retained for traceability
+3,FIRST TIME HOMEBUYER INDICATOR,first_time_homebuyer_indicator,"Distinguishes between purchase, purchase as primary residence, purchase with no ownership interest.",Y = Yes; N = No; 9 = Not available or Not applicable,Not used
+4,MATURITY DATE,maturity_date_raw,"The month and year that the final scheduled payment on the mortgage
+is to be made as stated on the original mortgage note.",Format: YYYYMM,Transformed / Retained for traceability
+5,METROPOLITAN STATISTICAL AREA (MSA) OR METROPOLITAN DIVISION,msa_or_metropolitan_division,Metropolitan Division or MSA Code.,"Null indicates that the area in which the mortgaged property is located is a) neither an MSA nor a Metropolitan Division, or b) unknown.",Not used
+6,MORTGAGE INSURANCE PERCENTAGE (MI %),mortgage_insurance_percentage_raw,The percentage of mortgage insurance coverage obtained at origination in effect at the time of Freddie Mac’s purchase of the mortgage loan.,1%-55%; 0 = No MI; 999 = Not available,Transformed / Retained for traceability
+7,NUMBER OF UNITS,number_of_units_raw,The number of dwelling units in the mortgaged property at the time the loan was originated.,"range 1-4; <1, >4, or 99 = Not available",Transformed / Retained for traceability
+8,OCCUPANCY STATUS,occupancy_status,The classification describing the property occupancy status at the time the loan was originated.,P = Primary residence; I = Investment property; S = Second home; 9 = Not available,Used
+9,ORIGINAL COMBINED LOAN-TO-VALUE (CLTV),original_cltv_raw,"The ratio, expressed as a percentage, obtained by dividing the amount of all known outstanding loans at origination by the value of the property.",2018Q1 and prior: 6%-200%; 2018Q2 and later: 1%-998%; HARP: 1%-998%; 999 = Not available,Transformed / Retained for traceability
+10,ORIGINAL DEBT-TO-INCOME (DTI) RATIO,original_dti_raw,The ratio obtained by dividing the total monthly debt expense by the total monthly income of the borrower at the time the loan was originated.,range 0%-65%; 999 = Not available,Transformed / Retained for traceability
+11,ORIGINAL UPB,original_upb_raw,The dollar amount of the loan as stated on the note at the time the loan was originated.,"Original UPB is rounded to the nearest $1,000",Transformed / Retained for traceability
+12,ORIGINAL LOAN-TO-VALUE (LTV),original_ltv_raw,"The ratio, expressed as a percentage, obtained by dividing the amount of the loan at origination by the value of the property.",2018Q1 and prior: 6%-105%; 2018Q2 and later: 1%-998%; HARP: 1%-998%; 999 = Not available,Transformed / Retained for traceability
+13,ORIGINAL INTEREST RATE,original_interest_rate_raw,The interest rate of the loan as stated on the note at the time the loan was originated.,,Transformed / Retained for traceability
+14,CHANNEL,channel,The origination channel used by the party that delivered the loan to the issuer.,"R = Retail; B = Broker; C = Correspondent; T = Third Party origination, not specified; 9 = Not available",Not used
+15,PREPAYMENT PENALTY INDICATOR,prepayment_penalty_indicator,The indicator denoting whether the borrower is subject to a penalty for early payment of principal.,Y = Yes; N = No,Not used
+16,AMORTIZATION TYPE,amortization_type,The classification of the loan as having either a fixed- or an adjustable interest rate.,FRM = Fixed rate; ARM = Adjustable rate,Not used
+17,PROPERTY STATE,property_state,A two-letter abbreviation indicating the state or territory within which the property securing the mortgage is located.,"e.g. AL, TX, VA, etc",Not used
+18,PROPERTY TYPE,property_type,The classification describing the type of property that secures the loan.,CP = Cooperative; CO = Condominium; PU = Planned Unit Development; SF = Single-Family; MH = Manufactured Housing; 99 = Not available,Used
+19,POSTAL CODE,postal_code,The first three digits of the postal code for the location of the mortgaged property.,000 = Unknown,Not used
+20,LOAN IDENTIFIER,loan_identifier,The unique identifier assigned to each loan.,Format: PYYQnXXXXXXX; Product F = FRM; Product A = ARM; YYQn = origination year and quarter; XXXXXXX = randomly assigned digits,Key
+21,LOAN PURPOSE,loan_purpose,The classification describing the purpose of the loan.,P = Purchase; C = Refinance with Cash Out; N = Refinance with No Cash Out; R = Refinance Not Specified; 9 = Not available,Used
+22,ORIGINAL LOAN TERM,original_loan_term_raw,The number of months in which regularly scheduled borrower payments are due.,Calculation: Loan Maturity Date (MM/YY) – Loan First Payment Date (MM/YY) + 1,Transformed / Retained for traceability
+23,NUMBER OF BORROWERS,number_of_borrowers_raw,"The number of borrowers who, at the time the loan was originated, are obligated to repay the loan.","2018Q1 and prior: 1 = 1 borrower; 2 = 2 borrowers or more; 2018Q2 and later: 1 = 1 borrower; 2 = 2 borrowers, etc; 99 = Not available",Transformed / Retained for traceability
+24,SELLER NAME,seller_name,The name of the entity acting as the seller of the loan to Freddie Mac at the time of acquisition.,Seller name or 'OTHER',Not used
+25,SUPER CONFORMING FLAG,super_conforming_flag,"For mortgages that exceed conforming loan limits with origination dates on or after October 1, 2008 and were delivered to Freddie Mac on or after January 1, 2009.",Y = Yes; N = Not Super Conforming,Not used
+26,PRE-HARP LOAN SEQUENCE NUMBER,pre_harp_loan_sequence_number,The Loan Sequence Number link that associates a Relief Refinance loan to the loan from which it was refinanced within in the Dataset.,PYYQnXXXXXXX. Product F = FRM; Product A = ARM; YYQn = origination year and quarter; XXXXXXX = randomly assigned digits. Populated only for loans where the HARP Indicator is set to Y. All other loans will be blank.,Not used
+27,SPECIAL ELIGIBILITY PROGRAM,special_eligibility_program,The indicator denoting if a loan participates in any of the listed Freddie Mac programs.,"H = Home possible; F = HFA Advantage; R = Refi Possible; Null = Not available or Not applicable. The standard dataset discloses these enumerations for loans funded on or after March 1, 2015.",Not used
+28,HARP INDICATOR,harp_indicator,The indicator denoting whether the loan is part of Freddie Mac’s Relief Refinance Program.,Y = Relief Refinance Loan; N = Non-Relief Refinance Loan. HARP loans represent the subset of Relief Refinance loans that also have an Original Loan-to-Value greater than 80%.,Not used
+29,PROPERTY VALUATION METHOD,property_valuation_method,"The indicator denoting which method was used to obtain a property appraisal, if any.",1 = Appraisal Waiver (ACE); 2 = Appraisal; 3 = Other; 4 = ACE + PDR; 7 = Not available,Not used
+30,INTEREST ONLY (I/O) INDICATOR,interest_only_indicator,The indicator denoting whether the loan only requires interest payments for a specified period beginning with the first payment date.,Y = Yes; N = No,Not used
+31,VANTAGESCORE 4.0,vantagescore_4_raw,The standardized VantageScore® 4.0 (VS4) credit score used to evaluate the borrower during the loan origination process.,"range 300-850; <300, >850, or 9999 = Not available",Transformed / Retained for traceability
+32,,classic_fico,classic_fico_raw (text) cast to integer.,,Used
+33,,first_payment_month,"first_payment_date_raw (text), YYYYMM, transformed into date format (YYYY-MM-DD).",,Used
+34,,maturity_month,"maturity_date_raw (text), YYYYMM, transformed into date format (YYYY-MM-DD).",,Used
+35,,mortgage_insurance_percentage,mortgage_insurance_percentage_raw (text) cast to numeric.,,Not used
+36,,number_of_units,number_of_units_raw (text) cast to integer.,,Not used
+37,,original_cltv,original_cltv_raw (text) cast to numeric.,,Used
+38,,original_dti,original_dti_raw (text) cast to numeric.,,Used
+39,,original_upb,original_upb_raw (text) cast to numeric.,,Used
+40,,original_ltv,original_ltv_raw (text) cast to numeric.,,Used
+41,,original_interest_rate,original_interest_rate_raw (text) cast to numeric.,,Not used
+42,,original_loan_term,original_loan_term_raw (text) cast to integer.,,Not used
+43,,number_of_borrowers,number_of_borrowers_raw (text) cast to integer.,,Not used
+44,,vantagescore_4,vantagescore_4_raw (text) cast to integer.,,Not used

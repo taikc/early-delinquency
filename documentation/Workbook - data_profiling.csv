@@ -1,0 +1,19 @@
+Numeric variable,Valid records,Minimum,P25,Median,P75,P90,P99,Maximum,Notes,Source,Profile Date,Version
+FICO,"49,993",600,719,759,788,802,817,848,7 sentinel values (9999); valid documented range 300–850.,origination,21/11/2026,1.0
+DTI,"49,992",1,27,35,42,46,50,64,8 sentinel values (999); documentation says values above 65 are unavailable. Nonnegative lower bound is a logical check to confirm; current observed valid range 1–64.,origination,21/11/2026,1.0
+LTV,"50,000",6,59,72,80,95,97,97,No 999 sentinel observed.,origination,21/11/2026,1.0
+CLTV,"50,000",6,59,72,80,95,97,105,Maximum 105; do not automatically classify >100 as invalid.,origination,21/11/2026,1.0
+UPB,"50,000","20,000","175,000","260,000","374,000","500,000","744,000","1,575,000",Currency units as represented in source.,origination,21/11/2026,1.0
+Interest Rate,"50,000",2,3,3,3,4,4,6,Observed values; no sentinel reported.,origination,21/11/2026,1.0
+Categorical variable,Category,Loan count,"Share of 50,000",Interpretation,,,,,,Source,Profile Date,Version
+Loan purpose,N,"19,144",38.29%,Category retained; verify code labels against guide before narrative interpretation.,,,,,,performance,21/11/2026,1.0
+Loan purpose,P,"17,077",34.15%,Category retained; verify code labels against guide before narrative interpretation.,,,,,,performance,21/11/2026,1.0
+Loan purpose,C,"13,779",27.56%,Category retained; verify code labels against guide before narrative interpretation.,,,,,,performance,21/11/2026,1.0
+Occupancy,P,"45,682",91.36%,Dominant category.,,,,,,performance,21/11/2026,1.0
+Occupancy,I,"2,523",5.05%,Smaller subgroup; report n and event count.,,,,,,performance,21/11/2026,1.0
+Occupancy,S,"1,795",3.59%,Smaller subgroup; report n and event count.,,,,,,performance,21/11/2026,1.0
+Property type,SF,"31,860",63.72%,Large group.,,,,,,performance,21/11/2026,1.0
+Property type,PU,"13,891",27.78%,Large group.,,,,,,performance,21/11/2026,1.0
+Property type,CO,"3,896",7.79%,Moderate/smaller group.,,,,,,performance,21/11/2026,1.0
+Property type,MH,281,0.56%,Sparse; descriptive/cautious interpretation.,,,,,,performance,21/11/2026,1.0
+Property type,CP,72,0.14%,Very sparse; avoid strong subgroup inference.,,,,,,performance,21/11/2026,1.0
